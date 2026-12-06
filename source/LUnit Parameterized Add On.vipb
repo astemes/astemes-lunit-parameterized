@@ -1,4 +1,4 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-02-15 13:14:08" Modified_Date="2026-03-09 08:48:45" Creator="AntonSundqvist" Comments="" ID="0be4e80437c8e97b23631d8bc06f7daf">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-02-15 13:14:08" Modified_Date="2026-12-06 20:25:23" Creator="AntonSundqvist" Comments="" ID="49514c75d7046921f33f53dcdd7dd55d">
   <Library_General_Settings>
     <Package_File_Name>astemes_lib_lunit_parameterized_add_on</Package_File_Name>
     <Library_Version>1.1.9.7</Library_Version>
@@ -14,6 +14,8 @@
     <Product_Name>LUnit Parameterized Add-On</Product_Name>
     <Was_Built>true</Was_Built>
     <Target>LabVIEW</Target>
+    <Package_LabVIEW_Save_Version>false</Package_LabVIEW_Save_Version>
+    <LabVIEW_Save_Version/>
   </Library_General_Settings>
   <Advanced_Settings>
     <Package_Dependencies>
@@ -38,8 +40,8 @@ Use the class private data to bundle parameters to be used in the tests.</Descri
       <Packager>Anton Sundqvist</Packager>
       <URL>https://github.com/Astemes/astemes-lunit-parameterized-test</URL>
       <Release_Notes>- Fix #10: Improvements to results when re-running failed tests
-
-This release includes recent performance optimizations in LUnit making it even snappier than before.</Release_Notes>
+- Improvement: This release includes recent performance optimizations in LUnit making it even snappier than before.
+- Fix: vi.lib path resolution when the add-on is installed in an lvpm venv</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
