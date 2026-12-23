@@ -26,6 +26,18 @@
 	<Item Name="Parameterized Test Case.ctl" Type="Class Private Data" URL="Parameterized Test Case.ctl">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
 	</Item>
+	<Item Name="Private" Type="Folder">
+		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
+		<Item Name="Report Discovery Error.vi" Type="VI" URL="../Report Discovery Error.vi">
+			<Property Name="NI.ClassItem.ConnectorPane" Type="Bin">)!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!'.!!!!#Q!-1#%'=X2B&gt;(6T!!!,1!-!"'.P:'5!!""!-0````]'=W^V=G.F!!!71&amp;!!!Q!!!!%!!AFF=H*P=C"P&gt;81!"!!!!$2!=!!?!!!5%F2F=X1A5X6J&gt;'5O&lt;(:D&lt;'&amp;T=Q!!&amp;%R6&lt;GFU)&amp;2F=X1A5X6J&gt;'5A4X6U!!!A1&amp;!!!Q!!!!%!!B.F=H*P=C"J&lt;C!I&lt;G]A:8*S&lt;X)J!#2!5!!$!!!!!1!#&amp;E6S=G^S)'*F:G^S:3"%;8.D&lt;X:F=HE!!$*!=!!?!!!5%F2F=X1A5X6J&gt;'5O&lt;(:D&lt;'&amp;T=Q!!%UR6&lt;GFU)&amp;2F=X1A5X6J&gt;'5A37Y!2E"Q!"Y!!#%@5'&amp;S97VF&gt;'6S;8JF:#"5:8.U)%.B=W5O&lt;(:D&lt;'&amp;T=Q!;5'&amp;S97VF&gt;'6S;8JF:#"5:8.U)%.B=W5A37Y!!&amp;1!]!!-!!-!"!!%!!5!"!!%!!1!"!!'!!=!#!!*!Q!!?!!!$1A!!!!!!!!!!!!!$1I!!!!!!!!!!!!!!!!!!!!!!!!+!!!!#!!!!")!!!!1!!!!!!%!#A!!!!!</Property>
+			<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+			<Property Name="NI.ClassItem.Flags" Type="Int">16777344</Property>
+			<Property Name="NI.ClassItem.IsStaticMethod" Type="Bool">true</Property>
+			<Property Name="NI.ClassItem.MethodScope" Type="UInt">2</Property>
+			<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+			<Property Name="NI.ClassItem.State" Type="Int">1352671760</Property>
+		</Item>
+	</Item>
 	<Item Name="Parameters.vi" Type="VI" URL="../Parameters.vi">
 		<Property Name="NI.ClassItem.ConnectorPane" Type="Bin">)!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!&amp;T!!!!$!!-1#%'=X2B&gt;(6T!!!,1!-!"'.P:'5!!""!-0````]'=W^V=G.F!!!71&amp;!!!Q!!!!%!!AFF=H*P=C"P&gt;81!"!!!!!Z!-0````]%4G&amp;N:1!!.E"Q!"Y!!#%@5'&amp;S97VF&gt;'6S;8JF:#"5:8.U)%.B=W5O&lt;(:D&lt;'&amp;T=Q!+5'&amp;S97VF&gt;'6S=Q!!&amp;%"1!!)!"1!'#6"B=G&amp;N:82F=A!91%!!!@````]!"QJ198*B&lt;76U:8*T!!!A1&amp;!!!Q!!!!%!!B.F=H*P=C"J&lt;C!I&lt;G]A:8*S&lt;X)J!%:!=!!?!!!B(V"B=G&amp;N:82F=GF[:71A6'6T&gt;#"$98.F,GRW9WRB=X-!'F"B=G&amp;N:82F=GF[:71A6'6T&gt;#"$98.F)%FO!!"5!0!!$!!$!!1!#!!%!!1!"!!%!!1!#1!%!!1!#A)!!(A!!!U)!!!!!!!!#1!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!#!!!!!!!!!!!!!!!E!!!!!!"!!M!!!!!</Property>
 		<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>

@@ -64,6 +64,7 @@
 		<Item Name="Tests" Type="Folder">
 			<Item Name="Parameterized Test Case Test.lvclass" Type="LVClass" URL="../../tests/Parameterized Test Case Test/Parameterized Test Case Test.lvclass"/>
 		</Item>
+		<Item Name="Discovery Error.lvclass" Type="LVClass" URL="../Discovery Error/Discovery Error.lvclass"/>
 		<Item Name="Parameter.lvclass" Type="LVClass" URL="../Parameter/Parameter.lvclass"/>
 		<Item Name="Parameterized Test Case.lvclass" Type="LVClass" URL="../Parameterized Test Case/Parameterized Test Case.lvclass"/>
 		<Item Name="Parameterized Test Suite.lvclass" Type="LVClass" URL="../Parameterized Test Suite/Parameterized Test Suite.lvclass"/>
@@ -129,6 +130,10 @@
 				<Property Name="Source[11].itemID" Type="Ref">/My Computer/Project Provider/GProviders/LUnit_param_signed.ini</Property>
 				<Property Name="Source[11].newName" Type="Str">signed.ini</Property>
 				<Property Name="Source[11].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[12].destinationIndex" Type="Int">6</Property>
+				<Property Name="Source[12].itemID" Type="Ref">/My Computer/Discovery Error.lvclass</Property>
+				<Property Name="Source[12].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[12].type" Type="Str">Library</Property>
 				<Property Name="Source[2].Container.applyDestination" Type="Bool">true</Property>
 				<Property Name="Source[2].Container.applyInclusion" Type="Bool">true</Property>
 				<Property Name="Source[2].Container.depDestIndex" Type="Int">0</Property>
@@ -172,7 +177,7 @@
 				<Property Name="Source[9].newName" Type="Str">LUnit_Param_</Property>
 				<Property Name="Source[9].sourceInclusion" Type="Str">Exclude</Property>
 				<Property Name="Source[9].type" Type="Str">Container</Property>
-				<Property Name="SourceCount" Type="Int">12</Property>
+				<Property Name="SourceCount" Type="Int">13</Property>
 			</Item>
 		</Item>
 	</Item>
